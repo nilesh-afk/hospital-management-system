@@ -1,0 +1,8 @@
+# Enterprise Hospital Management System Dependencies
+
+# Core Testing Framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Document & PDF Generation (Optional, app has built-in fallbacks)
+reportlab>=3.6.0
